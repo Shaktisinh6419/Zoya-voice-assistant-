@@ -1,0 +1,32 @@
+{
+  "shaktisinhpadhiyar771@gmail.com": {
+    "uid": "jHN2qdapEmdelyGQcIscm99aJYg2",
+    "name": "Padhiyar Shaktisinh",
+    "email": "shaktisinhpadhiyar771@gmail.com",
+    "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocKIywhULFnGqric1i4vJLegupOEcRzBrZthbbQCM22J2midZg=s96-c",
+    "authProvider": "google",
+    "faceBiometrics": null,
+    "ageVerification": {
+      "ageGroup": "18+",
+      "verifiedAt": "2027-01-01T16:28:44.513Z"
+    },
+    "isVerified": true,
+    "isBlocked": false,
+    "role": "User",
+    "plan": "Free",
+    "voiceQueries": 0,
+    "voiceMinutes": 0,
+    "createdAt": "2027-01-01T16:28:55.068Z",
+    "lastActive": "2027-01-01T16:28:55.068Z"
+  },
+  "free_call_1798824101396@example.com": {
+    "uid": "user_2b829d831d212506",
+    "name": "Free Caller",
+    "email": "free_call_1798824101396@example.com",
+    "passwordHash": "scrypt:f1706c55debec41ab9afff85bc222c95:4ef71715a38f8abc60073709018dd9a7478e8e68a583487fabaf1f7f57f0e7bed98cc8ed7d68f1077fffe76432652e63cfa985cc1f2a9496276a91850aebd73d",
+    "faceBiometrics": null,
+    "ageVerification": null,
+    "plan": "Free",
+    "createdAt": "2027-01-01T17:21:41.492Z"
+  }
+}

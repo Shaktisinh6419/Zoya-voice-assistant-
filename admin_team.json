@@ -1,0 +1,11 @@
+[
+  {
+    "id": "adm_1",
+    "name": "Shaktisinh Padhiyar",
+    "email": "shaktisinhpadhiyar771@gmail.com",
+    "role": "Super Admin",
+    "permissions": ["all"],
+    "status": "Active",
+    "lastLogin": null
+  }
+]

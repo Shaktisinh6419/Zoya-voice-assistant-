@@ -1,0 +1,18 @@
+{
+  "banners": [],
+  "suggestedPrompts": [
+    "Arey Zoya, aaj main kaisa lag raha hoon?",
+    "Mujhe ek mazedaar roast sunao na!",
+    "YouTube khol do mere liye",
+    "Apna aura Cyber Cyan mein badlo",
+    "5 minute ka coffee timer lagao",
+    "Kya tum mujhse thoda flirt kar rahi ho?",
+    "Google pe aaj ki trending news dhoondo"
+  ],
+  "categories": [
+    { "id": "entertainment", "name": "Entertainment & Music", "active": true },
+    { "id": "productivity", "name": "Focus & Timers", "active": true },
+    { "id": "search", "name": "Web Intelligence", "active": true },
+    { "id": "fun", "name": "Roasts & Banter", "active": true }
+  ]
+}

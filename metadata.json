@@ -1,0 +1,11 @@
+{
+  "name": "Remix Zoya AI Assistant",
+  "description": "Real-time, voice-to-voice sassy and witty AI companion powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

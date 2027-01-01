@@ -1,0 +1,105 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile registered for Zoya AI Voice Assistant",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Unique Firebase Authentication UID"
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name of the user",
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "description": "User email address or phone identifier",
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Profile photo URL",
+          "maxLength": 2048
+        },
+        "authProvider": {
+          "type": "string",
+          "description": "Authentication provider method, e.g. google, password, biometric"
+        },
+        "role": {
+          "type": "string",
+          "description": "User role"
+        },
+        "plan": {
+          "type": "string",
+          "description": "Subscription tier"
+        },
+        "isVerified": {
+          "type": "boolean",
+          "description": "Account verification status"
+        },
+        "isBlocked": {
+          "type": "boolean",
+          "description": "Account block status"
+        },
+        "voiceQueries": {
+          "type": "number",
+          "description": "Count of voice queries"
+        },
+        "voiceMinutes": {
+          "type": "number",
+          "description": "Total voice minutes used"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Account creation timestamp"
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "description": "Last sign in timestamp"
+        },
+        "lastActive": {
+          "type": "string",
+          "description": "Last active timestamp"
+        }
+      },
+      "required": ["uid", "name", "email"]
+    },
+    "VoiceSessionLog": {
+      "title": "VoiceSessionLog",
+      "description": "Log entry of voice conversation sessions with Zoya",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "User who had the voice interaction"
+        },
+        "voice": {
+          "type": "string",
+          "description": "Voice persona used, e.g. Aoede, Kore, Zephyr"
+        },
+        "mood": {
+          "type": "string",
+          "description": "Hologram theme mood"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Session timestamp"
+        }
+      },
+      "required": ["userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Collection of user profiles keyed by Firebase Auth UID"
+    },
+    "/users/{userId}/sessions/{sessionId}": {
+      "schema": "VoiceSessionLog",
+      "description": "Subcollection of voice session logs for each user"
+    }
+  }
+}
