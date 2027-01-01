@@ -112,22 +112,29 @@ class MainActivity : AppCompatActivity() {
                         true
                     }
                 }
-                val activeHost = Uri.parse(getActiveServerUrl()).host
-                val targetHost = request.url?.host
-                if (url.startsWith("https://") && activeHost != null && targetHost == activeHost) {
-                    return false
-                }
-                // External HTTPS links (YouTube, Google, etc.) open safely outside Zoya
-                if (url.startsWith("https://")) {
+                val host = request?.url?.host?.lowercase() ?: ""
+                val isExternalMediaOrSocial = host.contains("youtube.com") ||
+                    host.contains("youtu.be") ||
+                    host.contains("spotify.com") ||
+                    host.contains("instagram.com") ||
+                    host.contains("facebook.com") ||
+                    host.contains("twitter.com") ||
+                    host.contains("x.com") ||
+                    host.contains("wikipedia.org")
+
+                if (isExternalMediaOrSocial) {
                     return try {
-                        val ext = Intent(Intent.ACTION_VIEW, Uri.parse(url))
-                        ext.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        val ext = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        }
                         startActivity(ext)
                         true
                     } catch (_: Exception) {
                         false
                     }
                 }
+
+                // Keep all Zoya app screens, authentication, and routing 100% inside native APK!
                 return false
             }
         }
